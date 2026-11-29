@@ -4,5 +4,7 @@
 
 ### AI-Guided area & object mapping
 
+<div align="left">
+
 ## Project Overview
 This project ...
